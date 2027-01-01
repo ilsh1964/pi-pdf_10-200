@@ -1,0 +1,18 @@
+# set line numbers
+set linenumbers
+
+# Indent new lines to the previous line’s indentation
+set autoindent
+
+# Do case sensitive searches by default
+set casesensitive
+
+# tab size
+set tabsize 4
+
+# Convert typed tabs to spaces.
+set tabstospaces
+
+# enable the mouse
+set mouse
+
